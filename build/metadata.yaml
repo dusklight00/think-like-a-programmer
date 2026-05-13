@@ -1,0 +1,41 @@
+title: "Think Like a Programmer"
+subtitle: "Developing the Mindset Behind Great Software Engineering"
+author: "Author Name Placeholder"
+language: en-US
+rights: "Copyright © 2026 Author Name Placeholder. All rights reserved."
+subject: "Programming, software engineering, problem solving"
+keywords:
+  - programming
+  - software engineering
+  - debugging
+  - algorithms
+  - system design
+  - abstraction
+  - engineering mindset
+geometry: margin=1in
+fontsize: 11pt
+mainfont: "TeX Gyre Pagella"
+sansfont: "TeX Gyre Heros"
+monofont: "DejaVu Sans Mono"
+linestretch: 1.15
+toc: true
+toc-depth: 3
+number-sections: true
+link-citations: true
+colorlinks: true
+urlcolor: blue
+citecolor: blue
+filecolor: blue
+header-includes:
+  - |
+    \usepackage{booktabs}
+  - |
+    \usepackage{longtable}
+  - |
+    \usepackage{array}
+  - |
+    \usepackage{enumitem}
+  - |
+    \setlength{\parskip}{0.4em}
+  - |
+    \setlength{\parindent}{0pt}
