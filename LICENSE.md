@@ -1,6 +1,6 @@
 # License
 
-Copyright © 2026 Author Name Placeholder
+Copyright © 2026 Rahul Raj
 
 All rights reserved.
 
