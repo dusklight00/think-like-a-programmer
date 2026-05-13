@@ -41,12 +41,15 @@ A common mistake is to think decomposition means simply splitting code into many
 Use three lenses when breaking down a problem:
 
 ### 1. Functional lens
+
 What must the system do?
 
 ### 2. Structural lens
+
 What parts are naturally separate?
 
 ### 3. Temporal lens
+
 What must happen first, next, and last?
 
 These lenses often reveal different boundaries. A checkout flow, for example, might be functionally simple but temporally complex because payment, inventory, and notification each occur in a different phase.

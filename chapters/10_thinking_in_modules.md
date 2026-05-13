@@ -62,8 +62,12 @@ JavaScript pseudo-structure:
 
 ```js
 // invoice.js
-export function calculateTotal(items) { /* ... */ }
-export function createInvoice(customer, items) { /* ... */ }
+export function calculateTotal(items) {
+  /* ... */
+}
+export function createInvoice(customer, items) {
+  /* ... */
+}
 ```
 
 Now the module boundary makes the rules easier to test and change.

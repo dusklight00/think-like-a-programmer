@@ -53,7 +53,7 @@ TypeScript example:
 
 ```ts
 function exportUsers(users: User[]): string {
-  return users.map(user => `${user.id},${user.email}`).join("\n");
+  return users.map((user) => `${user.id},${user.email}`).join("\n");
 }
 ```
 

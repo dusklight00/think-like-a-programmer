@@ -62,8 +62,8 @@ JavaScript example:
 
 ```js
 function authenticate(user, password) {
-  if (!user) return { ok: false, reason: 'missing user' };
-  if (!password) return { ok: false, reason: 'missing password' };
+  if (!user) return { ok: false, reason: "missing user" };
+  if (!password) return { ok: false, reason: "missing password" };
   return checkCredentials(user, password);
 }
 ```
